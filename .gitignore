@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ray
+/tmp/ray/
+ray_results/
+
+# Hugging Face cache
+.cache/
+~/.cache/huggingface/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Data / models (don't commit weights or large data)
+*.bin
+*.safetensors
+data/raw/
+data/processed/
+
+# Secrets
+.env
+.env.*
+!.env.example
